@@ -9,7 +9,6 @@ from package.appointment import Appointments, Appointment
 from package.common import Common
 import json
 
-
 with open('config.json') as data_file:
     config = json.load(data_file)
 
